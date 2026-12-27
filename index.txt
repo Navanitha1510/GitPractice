@@ -3,3 +3,4 @@ My First Git Project
 I am learning Git and GitHub.
 This is my first file created for Git practice.
 I have successfully learned Git initialization, staging and committing.
+I am learning the Git diff command.
