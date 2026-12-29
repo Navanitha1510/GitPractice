@@ -1,0 +1,2 @@
+This file was created to practise Git fetch.
+I am learning how to inspect remote changes.
